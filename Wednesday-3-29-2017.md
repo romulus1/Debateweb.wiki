@@ -1,1 +1,1 @@
-hI
+At this point, I've completely given up on trying to make a server for it. I've used most of my time trying to make the homepage look good and aesthetic. But on the upside, it's looking pretty good.
